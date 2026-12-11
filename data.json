@@ -1,6 +1,11 @@
 {
   "archives": [
     {
+      "date": "2026-12-11",
+      "period": "1204-1211",
+      "url": "archive/2026-12-11.html"
+    },
+    {
       "date": "2026-12-04",
       "period": "1127-1204",
       "url": "archive/2026-12-04.html"
@@ -1184,6 +1189,125 @@
       "threads_youmei": 1290,
       "yt_youmei": 9460,
       "date": "2026-12-04"
+    },
+    {
+      "period": "1204-1211",
+      "youmei_followers": 30421,
+      "youmei_posts": 3,
+      "youmei_avg_engagement": 0.5,
+      "youmei_engagement_rate": 0.0016,
+      "youmei_score": 5.65,
+      "top_rival": "朝沐和安",
+      "top_rival_score": null,
+      "competitors_collected": 37,
+      "competitors_total": 39,
+      "competitor_fans": {
+        "椛兒": 429,
+        "璞之妍 Essenangelo": 21035,
+        "奈思診所": 50815,
+        "佳思優整形醫美": 3294,
+        "美力時尚(站前)": 6212,
+        "星采星和": 225151,
+        "元和雅整形外科": null,
+        "英爵醫美": 22505,
+        "君綺醫美": 147270,
+        "君綺漾": 24518,
+        "維格醫療集團": 32377,
+        "米蘭時尚": 114610,
+        "淨妍醫美(含盡是為妳)": 99011,
+        "聖宜診所": 115306,
+        "藝群醫學美容集團": 61982,
+        "越 L'EXCELLENCE": 12968,
+        "粹究美學": 8919,
+        "鉑金美醫 Birkin": 15367,
+        "美加醫美": 7098,
+        "聖緹雅醫美皮膚科": 24103,
+        "美麗線時尚診所": 27399,
+        "光澤診所": 14780,
+        "晶鑽診所": 97829,
+        "法喬醫美": 97991,
+        "萊佳形象美學": 30162,
+        "御美妍": 13953,
+        "朝沐和安": 1565,
+        "恆美學": 13850,
+        "尼斯診所": 36141,
+        "守葳診所": 3311,
+        "優越診所": 2630,
+        "韓娜斯": 3635,
+        "愛爾麗竹北": 1532,
+        "原美學": null,
+        "琢美妍": 3081,
+        "生活家": 3978,
+        "萊可美學": 4894,
+        "芮態診所": 6857,
+        "達昇美上美": 32140
+      },
+      "regions": {
+        "taipei": {
+          "n": 13,
+          "er_median": 0.0083,
+          "youmei_er": 0.0016
+        },
+        "taoyuan": {
+          "n": 5,
+          "er_median": 0.0035,
+          "youmei_er": null
+        },
+        "hsinchu_zhubei": {
+          "n": 10,
+          "er_median": 0.014,
+          "youmei_er": 0.0
+        },
+        "taichung": {
+          "n": 11,
+          "er_median": 0.0136,
+          "youmei_er": 0.0016
+        }
+      },
+      "industry_items": 4,
+      "google_reviews": {
+        "市府": 65,
+        "桃園": 98,
+        "新竹": 160,
+        "竹北": 93,
+        "台中": 308
+      },
+      "google_ratings": {
+        "市府": 4.6,
+        "桃園": 4.7,
+        "新竹": 4.8,
+        "竹北": 4.7,
+        "台中": 4.7
+      },
+      "youmei_posts_flag": "exact（FB 期間 3 則；依 5 倍中位數規則扣除 12/09 一則 3 讚，未扣除時每則 1.33、ER 0.0044%）",
+      "youmei_branches_fb": {
+        "桃園": {
+          "fans": 15194,
+          "posts": null
+        },
+        "新竹": {
+          "fans": 935,
+          "posts": null
+        },
+        "竹北": {
+          "fans": 367,
+          "posts": 1
+        }
+      },
+      "ig_youmei": {
+        "followers": 13235,
+        "posts": 3,
+        "avg_engagement": 10.33,
+        "er": 0.078
+      },
+      "six_dim_best": {
+        "clinic": "奈思診所",
+        "score": 7.79,
+        "basis": "IG"
+      },
+      "threads_youmei": 1289,
+      "yt_youmei": 9460,
+      "date": "2026-12-11"
     }
   ]
 }
