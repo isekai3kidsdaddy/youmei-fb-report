@@ -1194,12 +1194,12 @@
       "period": "1204-1211",
       "youmei_followers": 30421,
       "youmei_posts": 3,
-      "youmei_avg_engagement": 0.5,
-      "youmei_engagement_rate": 0.0016,
-      "youmei_score": 5.65,
+      "youmei_avg_engagement": 1.333,
+      "youmei_engagement_rate": 0.0044,
+      "youmei_score": 5.78,
       "top_rival": "朝沐和安",
       "top_rival_score": null,
-      "competitors_collected": 37,
+      "competitors_collected": 38,
       "competitors_total": 39,
       "competitor_fans": {
         "椛兒": 429,
@@ -1208,7 +1208,7 @@
         "佳思優整形醫美": 3294,
         "美力時尚(站前)": 6212,
         "星采星和": 225151,
-        "元和雅整形外科": null,
+        "元和雅整形外科": 4002,
         "英爵醫美": 22505,
         "君綺醫美": 147270,
         "君綺漾": 24518,
@@ -1245,23 +1245,23 @@
       "regions": {
         "taipei": {
           "n": 13,
-          "er_median": 0.0083,
-          "youmei_er": 0.0016
+          "er_median": 0.0136,
+          "youmei_er": 0.0044
         },
         "taoyuan": {
           "n": 5,
-          "er_median": 0.0035,
+          "er_median": 0.0062,
           "youmei_er": null
         },
         "hsinchu_zhubei": {
           "n": 10,
-          "er_median": 0.014,
+          "er_median": 0.0154,
           "youmei_er": 0.0
         },
         "taichung": {
           "n": 11,
-          "er_median": 0.0136,
-          "youmei_er": 0.0016
+          "er_median": 0.0164,
+          "youmei_er": 0.0044
         }
       },
       "industry_items": 4,
@@ -1279,7 +1279,7 @@
         "竹北": 4.7,
         "台中": 4.7
       },
-      "youmei_posts_flag": "exact（FB 期間 3 則；依 5 倍中位數規則扣除 12/09 一則 3 讚，未扣除時每則 1.33、ER 0.0044%）",
+      "youmei_posts_flag": "exact（FB 期間 3 則；12/11 起離群值須互動 ≥20，本週無離群）",
       "youmei_branches_fb": {
         "桃園": {
           "fans": 15194,
