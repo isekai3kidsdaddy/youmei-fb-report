@@ -1,6 +1,11 @@
 {
   "archives": [
     {
+      "date": "2026-12-18",
+      "period": "1211-1218",
+      "url": "archive/2026-12-18.html"
+    },
+    {
       "date": "2026-12-11",
       "period": "1204-1211",
       "url": "archive/2026-12-11.html"
@@ -1308,6 +1313,126 @@
       "threads_youmei": 1289,
       "yt_youmei": 9460,
       "date": "2026-12-11"
+    },
+    {
+      "period": "1211-1218",
+      "youmei_followers": 30412,
+      "youmei_posts": 2,
+      "youmei_avg_engagement": 2.5,
+      "youmei_engagement_rate": 0.0082,
+      "youmei_score": 6.7,
+      "top_rival": "優越診所",
+      "top_rival_score": null,
+      "competitors_collected": 38,
+      "competitors_total": 39,
+      "competitor_fans": {
+        "椛兒": 432,
+        "璞之妍 Essenangelo": 21049,
+        "奈思診所": 50788,
+        "佳思優整形醫美": 3344,
+        "美力時尚(站前)": 6258,
+        "星采星和": 225106,
+        "元和雅整形外科": 4025,
+        "英爵醫美": 22499,
+        "君綺醫美": 147321,
+        "君綺漾": 24549,
+        "維格醫療集團": 32342,
+        "米蘭時尚": 114623,
+        "淨妍醫美(含盡是為妳)": 99034,
+        "聖宜診所": 115338,
+        "藝群醫學美容集團": 62013,
+        "越 L'EXCELLENCE": 13005,
+        "粹究美學": 8923,
+        "鉑金美醫 Birkin": 15380,
+        "美加醫美": 7168,
+        "聖緹雅醫美皮膚科": 24105,
+        "美麗線時尚診所": 27415,
+        "光澤診所": 14777,
+        "晶鑽診所": 97789,
+        "法喬醫美": 97978,
+        "萊佳形象美學": 30221,
+        "御美妍": 14060,
+        "朝沐和安": 1565,
+        "恆美學": 13884,
+        "尼斯診所": 36162,
+        "守葳診所": 3327,
+        "優越診所": 2637,
+        "韓娜斯": 3639,
+        "愛爾麗竹北": 1547,
+        "原美學": null,
+        "琢美妍": 3088,
+        "生活家": 3982,
+        "萊可美學": 4891,
+        "芮態診所": 6875,
+        "達昇美上美": 32150
+      },
+      "regions": {
+        "taipei": {
+          "n": 9,
+          "er_median": 0.005,
+          "youmei_er": 0.0082
+        },
+        "taoyuan": {
+          "n": 3,
+          "er_median": 0.0025,
+          "youmei_er": 0.0
+        },
+        "hsinchu_zhubei": {
+          "n": 7,
+          "er_median": 0.005,
+          "youmei_er": 0.0
+        },
+        "taichung": {
+          "n": 7,
+          "er_median": 0.0049,
+          "youmei_er": 0.0082
+        }
+      },
+      "industry_items": 7,
+      "google_reviews": {
+        "市府": 65,
+        "桃園": 97,
+        "新竹": 160,
+        "竹北": 93,
+        "台中": 310
+      },
+      "google_ratings": {
+        "市府": 4.6,
+        "桃園": 4.7,
+        "新竹": 4.8,
+        "竹北": 4.7,
+        "台中": 4.7
+      },
+      "youmei_posts_flag": "exact（FB 期間 2 則；品牌貼文改用 username skindr.com.tw 抓取）",
+      "youmei_branches_fb": {
+        "桃園": {
+          "fans": 15175,
+          "posts": 1
+        },
+        "新竹": {
+          "fans": 935,
+          "posts": 1
+        },
+        "竹北": {
+          "fans": 368,
+          "posts": 1
+        }
+      },
+      "ig_youmei": {
+        "followers": 13244,
+        "posts": 2,
+        "avg_engagement": 4.0,
+        "er": 0.03
+      },
+      "six_dim_best": {
+        "clinic": "奈思診所",
+        "score": 7.72,
+        "basis": "IG"
+      },
+      "threads_youmei": 1284,
+      "yt_youmei": null,
+      "google_reviews_flag": "桃園 98→97 減少，已重抓一次仍為 97，需複核",
+      "date": "2026-12-18"
     }
   ]
 }
