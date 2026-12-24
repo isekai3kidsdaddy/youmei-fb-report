@@ -1442,11 +1442,11 @@
     {
       "period": "1217-1224",
       "youmei_followers": 30386,
-      "youmei_posts": null,
-      "youmei_avg_engagement": null,
-      "youmei_engagement_rate": null,
-      "youmei_score": null,
-      "top_rival": null,
+      "youmei_posts": 4,
+      "youmei_avg_engagement": 1.5,
+      "youmei_engagement_rate": 0.0049,
+      "youmei_score": 5.71,
+      "top_rival": "韓娜斯",
       "top_rival_score": null,
       "competitors_collected": 37,
       "competitors_total": 38,
@@ -1493,43 +1493,55 @@
       },
       "regions": {
         "taipei": {
-          "n": 0,
-          "er_median": null,
-          "youmei_er": null
+          "n": 19,
+          "er_median": 0.016,
+          "youmei_er": 0.0049
         },
         "taoyuan": {
-          "n": 0,
-          "er_median": null,
-          "youmei_er": null
+          "n": 7,
+          "er_median": 0.0047,
+          "youmei_er": 0.0
         },
         "hsinchu_zhubei": {
-          "n": 0,
-          "er_median": null,
-          "youmei_er": null
+          "n": 13,
+          "er_median": 0.0156,
+          "youmei_er": 0.0
         },
         "taichung": {
-          "n": 0,
-          "er_median": null,
-          "youmei_er": null
+          "n": 14,
+          "er_median": 0.0135,
+          "youmei_er": 0.0049
         }
       },
       "industry_items": 8,
-      "google_reviews": null,
-      "google_ratings": null,
-      "data_issue": "FB 貼文清單 API 回舊資料（星采、藝群 12/17 貼文單篇可開、清單卻沒有），FB 貼文數、互動率、地區中位數、六維度待確認；粉絲數正常",
-      "youmei_posts_flag": "api_stale（品牌與三分院清單皆為舊貼文，非 0 則）",
+      "google_reviews": {
+        "市府": 65,
+        "桃園": 97,
+        "新竹": 160,
+        "竹北": 93,
+        "台中": 311
+      },
+      "google_ratings": {
+        "市府": 4.6,
+        "桃園": 4.7,
+        "新竹": 4.8,
+        "竹北": 4.7,
+        "台中": 4.7
+      },
+      "data_issue": "FB 貼文清單 API 回舊資料，已於 12/24 下午改用 Chrome 逐家讀取補齊；涵蓋家數多於前幾週，地區中位數不可直接比較。原美學主粉專待人工指定",
+      "youmei_posts_flag": "exact（Chrome 讀取，FB 期間 4 則，全為 Reel）",
       "youmei_branches_fb": {
         "桃園": {
           "fans": 15165,
-          "posts": null
+          "posts": 3
         },
         "新竹": {
           "fans": 934,
-          "posts": null
+          "posts": 1
         },
         "竹北": {
           "fans": 369,
-          "posts": null
+          "posts": 1
         }
       },
       "ig_youmei": {
@@ -1539,13 +1551,13 @@
         "er": 0.0299
       },
       "six_dim_best": {
-        "clinic": "奈思診所",
-        "score": 4.08,
-        "basis": "IG，本週唯一可評分"
+        "clinic": "佳思優整形醫美",
+        "score": 7.73,
+        "basis": "FB"
       },
       "threads_youmei": null,
       "yt_youmei": null,
-      "google_reviews_flag": "內建瀏覽器離線，未更新",
+      "google_reviews_flag": "12/24 以 Chrome 讀取商家面板；桃園維持 97，12/18 的 98→97 仍待客服確認",
       "date": "2026-12-24"
     }
   ]
