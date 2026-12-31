@@ -1,6 +1,16 @@
 {
   "archives": [
     {
+      "date": "2026-12-31",
+      "period": "1225-1231",
+      "url": "archive/2026-12-31.html"
+    },
+    {
+      "date": "2026-12-25",
+      "period": "1218-1225",
+      "url": "archive/2026-12-25.html"
+    },
+    {
       "date": "2026-12-24",
       "period": "1217-1224",
       "url": "archive/2026-12-24.html"
@@ -1559,6 +1569,239 @@
       "yt_youmei": null,
       "google_reviews_flag": "12/24 以 Chrome 讀取商家面板；桃園維持 97，12/18 的 98→97 仍待客服確認",
       "date": "2026-12-24"
+    },
+    {
+      "period": "1218-1225",
+      "youmei_followers": 30387,
+      "youmei_posts": 4,
+      "youmei_avg_engagement": 1.5,
+      "youmei_engagement_rate": 0.0049,
+      "youmei_score": 5.66,
+      "top_rival": "韓娜斯",
+      "top_rival_score": null,
+      "competitors_collected": 37,
+      "competitors_total": 38,
+      "competitor_fans": {
+        "椛兒": 432,
+        "璞之妍 Essenangelo": 21055,
+        "奈思診所": 50707,
+        "佳思優整形醫美": 3380,
+        "美力時尚(站前)": 6294,
+        "星采星和": 225034,
+        "元和雅整形外科": 4040,
+        "英爵醫美": 22479,
+        "君綺醫美": 147346,
+        "君綺漾": 24567,
+        "維格醫療集團": 32295,
+        "米蘭時尚": 114438,
+        "淨妍醫美(含盡是為妳)": 99008,
+        "聖宜診所": 115205,
+        "藝群醫學美容集團": 61989,
+        "越 L'EXCELLENCE": 13036,
+        "粹究美學": 8928,
+        "鉑金美醫 Birkin": 15411,
+        "美加醫美": 7234,
+        "聖緹雅醫美皮膚科": 24092,
+        "美麗線時尚診所": 27416,
+        "光澤診所": 14769,
+        "晶鑽診所": 97615,
+        "法喬醫美": 97908,
+        "萊佳形象美學": 30283,
+        "御美妍": 14136,
+        "朝沐和安": 1570,
+        "恆美學": 13925,
+        "尼斯診所": 36180,
+        "守葳診所": 3338,
+        "優越診所": 2635,
+        "韓娜斯": 3642,
+        "愛爾麗竹北": 1554,
+        "原美學": null,
+        "琢美妍": 3104,
+        "生活家": 3982,
+        "萊可美學": null,
+        "芮態診所": 6881,
+        "達昇美上美": 32152
+      },
+      "regions": {
+        "taipei": {
+          "n": 19,
+          "er_median": 0.0201,
+          "youmei_er": 0.0049
+        },
+        "taoyuan": {
+          "n": 7,
+          "er_median": 0.0052,
+          "youmei_er": 0.0
+        },
+        "hsinchu_zhubei": {
+          "n": 13,
+          "er_median": 0.0128,
+          "youmei_er": null
+        },
+        "taichung": {
+          "n": 14,
+          "er_median": 0.0164,
+          "youmei_er": 0.0049
+        }
+      },
+      "industry_items": 8,
+      "google_reviews": null,
+      "google_ratings": null,
+      "data_issue": "FB 貼文清單 API 只回舊文；網址清單來自 12/24 瀏覽器讀取，互動數 12/25 逐篇重抓，12/24 16:00 後新貼文可能漏計。與 1217-1224 重疊 6 天",
+      "youmei_posts_flag": ">=4",
+      "youmei_branches_fb": {
+        "桃園": {
+          "fans": 15160,
+          "posts": 2
+        },
+        "新竹": {
+          "fans": 934,
+          "posts": null
+        },
+        "竹北": {
+          "fans": 368,
+          "posts": null
+        }
+      },
+      "ig_youmei": {
+        "followers": 13370,
+        "posts": 2,
+        "avg_engagement": 3.0,
+        "er": 0.0224
+      },
+      "six_dim_best": {
+        "clinic": "佳思優整形醫美",
+        "score": 7.58,
+        "basis": "FB"
+      },
+      "threads_youmei": 1285,
+      "yt_youmei": 9470,
+      "google_reviews_flag": "12/25 裝置離線，內建瀏覽器無法使用，待確認",
+      "date": "2026-12-25"
+    },
+    {
+      "period": "1225-1231",
+      "youmei_followers": 30376,
+      "youmei_posts": 3,
+      "youmei_avg_engagement": 0.67,
+      "youmei_engagement_rate": 0.0022,
+      "youmei_score": 6.27,
+      "top_rival": "韓娜斯",
+      "top_rival_score": null,
+      "competitors_collected": 37,
+      "competitors_total": 38,
+      "competitor_fans": {
+        "椛兒": 432,
+        "璞之妍 Essenangelo": 21067,
+        "奈思診所": 50657,
+        "佳思優整形醫美": 3430,
+        "美力時尚(站前)": 6328,
+        "星采星和": 225023,
+        "元和雅整形外科": 4056,
+        "英爵醫美": 22480,
+        "君綺醫美": 147422,
+        "君綺漾": 24584,
+        "維格醫療集團": 32279,
+        "米蘭時尚": 114450,
+        "淨妍醫美(含盡是為妳)": 99003,
+        "聖宜診所": 115261,
+        "藝群醫學美容集團": 62020,
+        "越 L'EXCELLENCE": 13081,
+        "粹究美學": 8929,
+        "鉑金美醫 Birkin": 15448,
+        "美加醫美": 7305,
+        "聖緹雅醫美皮膚科": 24090,
+        "美麗線時尚診所": 27424,
+        "光澤診所": 14767,
+        "晶鑽診所": 97574,
+        "法喬醫美": 97884,
+        "萊佳形象美學": 30331,
+        "御美妍": 14210,
+        "朝沐和安": 1569,
+        "恆美學": 13959,
+        "尼斯診所": 36219,
+        "守葳診所": 3338,
+        "優越診所": 2636,
+        "韓娜斯": 3641,
+        "愛爾麗竹北": 1554,
+        "原美學": null,
+        "琢美妍": 3110,
+        "生活家": 3981,
+        "萊可美學": null,
+        "芮態診所": 6890,
+        "達昇美上美": 32152
+      },
+      "regions": {
+        "taipei": {
+          "n": 17,
+          "er_median": 0.0108,
+          "youmei_er": 0.0022
+        },
+        "taoyuan": {
+          "n": 6,
+          "er_median": 0.002,
+          "youmei_er": 0.0066
+        },
+        "hsinchu_zhubei": {
+          "n": 12,
+          "er_median": 0.0102,
+          "youmei_er": null
+        },
+        "taichung": {
+          "n": 13,
+          "er_median": 0.0036,
+          "youmei_er": 0.0022
+        }
+      },
+      "industry_items": 6,
+      "google_reviews": {
+        "市府": 65,
+        "桃園": 97,
+        "新竹": 160,
+        "竹北": 93,
+        "台中": 311
+      },
+      "google_ratings": {
+        "市府": 4.6,
+        "桃園": 4.7,
+        "新竹": 4.8,
+        "竹北": 4.7,
+        "台中": 4.7
+      },
+      "youmei_posts_flag": "exact（Chrome 讀取）",
+      "youmei_branches_fb": {
+        "桃園": {
+          "fans": 15144,
+          "posts": 1
+        },
+        "新竹": {
+          "fans": 933,
+          "posts": 0
+        },
+        "竹北": {
+          "fans": 369,
+          "posts": 0
+        },
+        "台中": {
+          "fans": 289,
+          "posts": 3
+        }
+      },
+      "ig_youmei": {
+        "followers": 13369,
+        "posts": 1,
+        "avg_engagement": 1.0,
+        "er": 0.0075
+      },
+      "six_dim_best": {
+        "clinic": "佳思優整形醫美",
+        "score": 7.31,
+        "basis": "FB"
+      },
+      "threads_youmei": 1284,
+      "yt_youmei": 9470,
+      "google_reviews_flag": "12/31 內建瀏覽器讀取商家面板",
+      "date": "2026-12-31"
     }
   ]
 }
